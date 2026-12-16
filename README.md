@@ -2,9 +2,9 @@
 
 **AI Architect · Technical Lead · Agentic AI security**
 
-I'm an AI architect with a forward deployed mindset: I work alongside customers to drive AI adoption and grow their AI fleet, building agentic AI that holds up in production for regulated industries like financial services, insurance, and healthcare. Fifteen years of Python and .NET across Charles Schwab (Azure and Google Cloud with Vertex AI), Microsoft (Azure OpenAI, Semantic Kernel, LangChain), and Philips (AWS).
+I'm a hands-on AI architect and technical lead with a forward deployed mindset: I work alongside customers to get AI adopted, then expand from a first agent to a fleet of them, across Azure, GCP, and AWS in regulated industries. I build agentic AI that holds up in production for financial services, insurance, and healthcare. Fifteen years of Python and .NET across Charles Schwab (Azure and Google Cloud with Vertex AI), Microsoft (Azure OpenAI, Semantic Kernel, LangChain), and Philips (AWS).
 
-On the side, I run empirical safety research on autonomous agents and ship the tooling that operationalizes it. Current work covers attack categories C1-C4 tested across 29 models and 8 providers, with C5-C7 as an early pilot; the findings feed into production-ready detectors, evals, and red-team plugins contributed to garak, deepeval, promptfoo, and inspect_evals.
+On the side, I run empirical safety research on autonomous agents and ship the tooling that operationalizes it. Current work covers attack categories C1-C4 tested across 29 models and 8 providers, with C5-C7 as an early pilot; the findings feed into production-ready detectors, evals, and red-team plugins submitted to garak, deepeval, and promptfoo.
 
 I also wrote [The Visibility Tax](https://lavkesh.com/book), a book about staying an individual contributor on purpose in a career built to push you into management.
 
